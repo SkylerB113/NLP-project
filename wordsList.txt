@@ -1,0 +1,5 @@
+string
+2D array
+array
+loop
+variable

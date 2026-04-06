@@ -1,0 +1,17 @@
+What I prompted: I had been struggling to keep the program running after one question,
+so I had asked AI: "how do I keep my program running after choosing an option?"
+(I had pasted my options section)
+
+Response: 
+"Scanner input = new Scanner(System.in);
+
+    boolean keepRunning = true;
+
+    while (keepRunning) {"
+
+What I prompted: I had also asked AI for general help with incorporating user input.
+I did not use it to create the whole program, but I had bugs and fixes that I couldn't figure out,
+so I had pasted my code and asked help with fixing and such. Specifically
+
+Response: not a specific response but helped with certain bugs (things named wrong,
+how to stop/continue loops, syntax errors, etc.)
